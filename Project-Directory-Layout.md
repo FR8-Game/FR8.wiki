@@ -1,3 +1,5 @@
+| | |
+|-|-|
 |**Assets** | |
 |**Code** | Scripts, Shaders, and their strongly related files. |
 |**Editor** | Editor Scripts, will not be included in build. [.cs] |
