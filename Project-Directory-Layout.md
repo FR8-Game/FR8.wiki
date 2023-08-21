@@ -1,11 +1,11 @@
 * Assets
  * Code
-    * Editor
-    * Icons
-    * Scripts
-    * Shaders
-  * Config
-  * Content
-  * Files
-  * Plugins
-  * Scenes
+  * Editor
+  * Icons
+  * Scripts
+  * Shaders
+ * Config
+ * Content
+ * Files
+ * Plugins
+ * Scenes
