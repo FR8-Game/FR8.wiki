@@ -19,7 +19,7 @@
 │ │ ├─Dialogue      : Objects relating to the Dialogue System                                                                  [`DialogueChain`]
 │ │ ├─Identities                                                                                                               [`DialogueSource`]
 │ │ ├─Fonts                                                                                                                   
-│ │ ├─_FONT NAME_                                                                                                             
+│ │ ├─[FONT NAME]                                                                                                             
 │ │ │ ├─Assets      : TextMesh Pro Font File Assest                                                                            [`TMP_Font Asset`]
 │ │ │ └─Files       : Font Files                                                                                               [.tff]
 │ │ ├─Materials     : Unity Material Files and Associated Textures.                                                            [.mat, .tga]
@@ -37,5 +37,5 @@
 │ │ │ └─Primatives  : Unity 2D Sprite Primatives                                                                               [.png]
 ├─Plugins           : Non Unity Plugins                                                                                       
 ├─Scenes            : Scenes and Associated Files                                                                              [.scene]
-│ └─_SCENE NAME_                                                                                                              
+│ └─[SCENE NAME]                                                                                                              
 ```
