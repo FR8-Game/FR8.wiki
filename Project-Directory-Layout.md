@@ -1,5 +1,5 @@
 * Assets
-  * Code
+ * Code
     * Editor
     * Icons
     * Scripts
