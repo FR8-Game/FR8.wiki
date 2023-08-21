@@ -1,3 +1,4 @@
+```
 ├─Assets                                                                                                                      
 ├─Code              : Scripts, Shaders, and their strongly related files.                                                     
 │ ├─Editor          : Editor Scripts, will not be included in build.                                                           [.cs]
@@ -37,3 +38,4 @@
 ├─Plugins           : Non Unity Plugins                                                                                       
 ├─Scenes            : Scenes and Associated Files                                                                              [.scene]
 │ └─[SCENE NAME]                                                                                                              
+```
