@@ -1,14 +1,14 @@
 # FR8 Wiki
-### [Home](https://github.com/FR8-Game/FR8/wiki)
+### [[Home]]
 * ### Project 
-  * [Project Directory Layout](https://github.com/FR8-Game/FR8/wiki/Project-Directory-Layout)
+  * [[Project Directory Layout]]
 * ### Train
-  * [Train Locomotion](https://github.com/FR8-Game/FR8/wiki/Train-Locomotion)
-  * [Drivers](https://github.com/FR8-Game/FR8/wiki/Drivers)
-  * [Locomotive](https://github.com/FR8-Game/FR8/wiki/Locomotive)
+  * [[Train Locomotion]]
+  * [[Drivers]]
+  * [[Locomotive]]
 * ### Player
-  * [Player Avatar](https://github.com/FR8-Game/FR8/wiki/Player-Avatar)
+  * [[Player Avatar]]
 * ### Track
-  * [Track Splines](https://github.com/FR8-Game/FR8/wiki/Track-Splines)
-  * [Track Mesh Generation](https://github.com/FR8-Game/FR8/wiki/Track-Mesh-Generation)
+  * [[Track Splines]]
+  * [[Track Mesh Generation]]
 ***
