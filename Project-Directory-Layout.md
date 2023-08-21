@@ -4,7 +4,7 @@
 | Code | Scripts, Shaders, and their strongly related files. | |
 |  Editor | Editor Scripts, will not be included in build. | .cs |
 |  Icons | Icons for scripts. | .png |
-│  Scripts | Scripts | .cs |
+|  Scripts | Scripts | .cs |
 |  Shaders | Shaders, Shadergraphs, and SubGraphs. | .shader, .hlsl, .shadergraph, .shadersubgraph |
 | Config | Objects relating to project wide config and Unity required project configuration files. |
 |  Build Tools | BuildMage tools, used to automate the build process. | `BuildMage` |
