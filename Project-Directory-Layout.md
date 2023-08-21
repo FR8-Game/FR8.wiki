@@ -1,4 +1,4 @@
-|* **Assets** |
+|* **Assets** | |
 |  * **Code** | Scripts, Shaders, and their strongly related files. |
 |    * **Editor** | Editor Scripts, will not be included in build. [.cs] |
 |    * **Icons** | Icons for scripts. [.png] |
@@ -13,27 +13,27 @@
 |      * **Rendering** | Configuration files for Unity's Universal Render Pipeline, and additional files such as Render Textures. |
 |      * **TextMesh Pro** | _Read Only_ Automatically Generated Files from TextMesh Pro. |
 |      * **UI Toolkit** | _Read Only_ Automatically Generated Files from UI Toolkit. |
-|  * **Content** |
-|    * **Animations** |
-|    * **Dialogue** |
-|      * **Identities** |
-|    * **Fonts** |
-|       * **Assets** |
-|        * _**FONT NAME**_ |
-|      * **Files** |
-|        * _**FONT NAME**_ |
-|    * **Materials** |
-|    * **Prefabs** |
-|    * **Signals** |
-|    * **Terrain** |
-|    * **VFX** |
-|  * **Files** |
-|    * **Heightmaps** |
-|    * **Models** |
-|    * **Textures** |
-|      * **Headshots** |
-|      * **Noise** |
-|      * **Primatives** |
-|  * **Plugins** |
-|  * **Scenes** |
-|    * _**SCENE NAME**_ |
+|  * **Content** | |
+|    * **Animations** | |
+|    * **Dialogue** | |
+|      * **Identities** | |
+|    * **Fonts** | |
+|       * **Assets** | |
+|        * _**FONT NAME**_ | |
+|      * **Files** | |
+|        * _**FONT NAME**_ | |
+|    * **Materials** | |
+|    * **Prefabs** | |
+|    * **Signals** | |
+|    * **Terrain** | |
+|    * **VFX** | |
+|  * **Files** | |
+|    * **Heightmaps** | |
+|    * **Models** | |
+|    * **Textures** | |
+|      * **Headshots** | |
+|      * **Noise** | |
+|      * **Primatives** | |
+|  * **Plugins** | |
+|  * **Scenes** | |
+|    * _**SCENE NAME**_ | |
