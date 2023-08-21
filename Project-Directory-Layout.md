@@ -15,27 +15,28 @@
 |**---Rendering** | Configuration files for Unity's Universal Render Pipeline, and additional files such as Render Textures. | |
 |**---TextMesh Pro** | _Read Only_ Automatically Generated Files from TextMesh Pro. | |
 |**---UI Toolkit** | _Read Only_ Automatically Generated Files from UI Toolkit. | |
-|**--Content** | | |
-|**---Animations** | | |
-|**---Dialogue** | | |
-|**---Identities** | | |
+|**--Content** | Files Created and Edited Within Unity. | |
+|**---Animations** | Animations and Animation Controllers | .controller, .anim  |
+|**---Dialogue** | Objects relating to the Dialogue System | `DialogueChain` |
+|**---Identities** | | `DialogueSource` |
 |**---Fonts** | | |
-|**----Assets** | | |
+|**----Assets** | TextMesh Pro Font File Assest | `TMP_Font Asset` |
 |_**-----FONT NAME**_ | | |
-|**----Files** | | |
+|**----Files** | Font Files | .tff |
 |_**-----FONT NAME**_ | | |
-|**---Materials** | | |
-|**---Prefabs** | | |
-|**---Signals** | | |
-|**---Terrain** | | |
-|**---VFX** | | |
-|**--Files** | | |
-|**---Heightmaps** | | |
-|**---Models** | | |
-|**---Textures** | | |
-|**----Headshots** | | |
-|**----Noise** | | |
-|**----Primatives** | | |
-|**-Plugins** | | |
-|**-Scenes** | | |
+|**---Materials** | Unity Material Files and Associated Textures. | .mat, .tga |
+|**---Prefabs** | | .prefab |
+|**---Signals** | Objects relating to the Signal System | `Signal` |
+|**---Terrain** | Objects | |
+|**----Data** | Terrain Data Objects | `TerrainData` |
+|**----Layers** | Terrain Layer Objects and Associated Textures | .terrainlayer, .tga  |
+|**---VFX** | Visual Effect Graphs | .vfx |
+|**--Files** | Files that are authored outside of unity | |
+|**---Heightmaps** | Heightmap Textures | .raw |
+|**---Models** | Models and Animation Exports from Artists | .fbx |
+|**---Textures** | Texture files that are not strongly associated with another object. | .tga |
+|**----Noise** | Generalist Noise Textures | |
+|**----Primatives** | _Read Only_ Unity 2D Sprite Primatives | .png |
+|**-Plugins** | Non Unity Plugins | |
+|**-Scenes** | Scenes and Associated Files | .scene |
 |_**--SCENE NAME**_ | | |
