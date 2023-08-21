@@ -1,9 +1,9 @@
 * Assets
   * Code
-   * Editor
-   * Icons
-   * Scripts
-   * Shaders
+    * Editor
+    * Icons
+    * Scripts
+    * Shaders
   * Config
   * Content
   * Files
