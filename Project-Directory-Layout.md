@@ -1,4 +1,4 @@
-*Assets
+* Assets
   * Code
     * Editor
     * Icons
