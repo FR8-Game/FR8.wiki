@@ -1,4 +1,3 @@
-| | |
 |-|-|
 |**Assets** | |
 |**Code** | Scripts, Shaders, and their strongly related files. |
